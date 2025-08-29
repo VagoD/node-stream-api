@@ -1,3 +1,4 @@
+import { GeppettoModel } from "@/enums/GeppettoModel";
 import OpenAI from "openai";
 
 export class GeppettoService {
@@ -7,7 +8,7 @@ export class GeppettoService {
 
     ask = async (question: string) => {
         return await this.client.responses.create({
-            model: "gpt-4.1",
+            model: GeppettoModel.GPT_4_1_NANO,
             input: question
         });
     }
